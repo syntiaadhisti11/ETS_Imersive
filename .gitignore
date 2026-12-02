@@ -10,3 +10,8 @@
 *.csproj 
 *.sln 
 *.user
+Assets/Resources/ 
+Assets/Resources.meta 
+Assets/Resources/ 
+Assets/Resources/ 
+Assets/Resources.meta 
