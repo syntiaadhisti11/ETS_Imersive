@@ -1,4 +1,4 @@
-[readme_md_untuk_proyek_ruang_kelas_3d_unity.md](https://github.com/user-attachments/files/35752795/readme_md_untuk_proyek_ruang_kelas_3d_unity.md)
+
 # 🏫 Simulasi Ruang Kelas 3D Interaktif — ETS Immersive
 
 Proyek pengembangan lingkungan ruang kelas 3D prosedural (*Procedural 3D Environment*) menggunakan **Unity 6 (6000.3.29f1) Universal Render Pipeline (URP)**. Seluruh struktur arsitektur ruangan, furnitur, tekstur prosedural, pencahayaan, hingga elemen interaktif dibangun melalui skrip C# (`ClassroomGenerator.cs`) tanpa bergantung pada aset eksternal berat.
